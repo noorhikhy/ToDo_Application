@@ -16,8 +16,10 @@ https://jsonplaceholder.typicode.com/todos?_limit=10
 
 ## Project Structure
 
+The project is organized into the following files and folders:
+
+```text
 todo-app/
-│
 ├── index.html
 ├── css/
 │   └── style.css
@@ -26,6 +28,7 @@ todo-app/
 │   ├── ui.js
 │   └── main.js
 └── README.md
+```
 
 ## JavaScript
 
