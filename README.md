@@ -5,10 +5,10 @@
 This is a To-Do Application built using HTML,CSS and JS.
 
 ## Technologies Used 
--HTML
--CSS
--JavaScript(ES modules)
--JSONPlaceholder API
+HTML
+CSS
+JavaScript(ES modules)
+JSONPlaceholder API
 
 ## API used
 
@@ -49,6 +49,6 @@ Creates and Updates HTML elements and displays tasks on the page.
 -Responsive Design
 
 ## how to Run
--Open the folder in VS code.
--Open index.html using Live server,
+Open the folder in VS code.
+Open index.html using Live server,
 
